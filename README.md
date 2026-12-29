@@ -10,10 +10,12 @@ If an image gets the color, print, seams, stitching, trims or hardware wrong, we
 
 ## What we make
 
-- On-model images for product pages
+- On-model images for product pages, Shopify stores and Amazon listings
 - Packshots in the same light as the on-model images
+- Whole collections on the same AI model, with a face we don't use for any other client
 - Lookbooks with one model across the set
 - Campaign images for ads and social posts
+- New ad images every month: 12 images with the same model and look
 - White-label sets for agencies
 
 ## What we've put on models
@@ -24,7 +26,7 @@ If an image gets the color, print, seams, stitching, trims or hardware wrong, we
 - [Shoes and socks](https://gordadigitallab.com/ai-shoe-sock-photography/): knee-high boots, and ankle socks that began with a phone photo
 - [Jewelry](https://gordadigitallab.com/ai-jewelry-photography/): an emerald-cut ring and textured wedding bands
 
-We've delivered 20+ brand projects, including activewear, tennis, dresses, satin and eveningwear, streetwear, footwear and jewelry.
+We've delivered 20+ brand projects, including activewear, tennis, dresses, satin and eveningwear, footwear and jewelry.
 
 ## How it works
 
