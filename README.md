@@ -42,7 +42,7 @@ An AI image can't tell a shopper how a garment fits a real body. If that's the q
 
 ## On GitHub
 
-- [Studios that turn flat lay photos into on-model photos](https://github.com/gordadigitallab/flat-lay-to-on-model-studios): 17 studios, with their location, what to send and who checks the images
+- [AI fashion photography studios that turn flat lays into on-model photos](https://github.com/gordadigitallab/flat-lay-to-on-model-studios): 19 studios, four with a US base, with what to send and who checks the images
 - [AI model disclosure rules for fashion ads](https://github.com/gordadigitallab/ai-ad-disclosure-rules): US states, the European Union and other countries, with a link to each law
 
 ## On our site
